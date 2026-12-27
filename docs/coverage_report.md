@@ -11,7 +11,8 @@ Generated from local files. Missing records are not treated as zero.
 - years_with_no_events: [1977]
 - numeric_displaced_values: 102
 - events_per_year_since_2015: {2015: 107, 2016: 135, 2017: 122, 2018: 120, 2019: 177, 2020: 153, 2021: 338, 2022: 1138, 2023: 634}
-- unmatched_names: ['Andaman & Nicobar Islands', 'Chandigarh', 'Dadar&Nagar Haveli', 'Dadra and Nagar Haveli', 'Daman', 'Daman & Diu', 'Daman and Diu', 'Delhi', 'Diu', 'East Rajasthan', 'Jammu & Kashmir', 'Jammu and Kashmir', 'Ladakh', 'Madras', 'New Delhi', 'Parts of Maharashtra', 'Puducherry']
+- out_of_scope_ut_names: ['Andaman & Nicobar Islands', 'Chandigarh', 'Dadar&Nagar Haveli', 'Dadra and Nagar Haveli', 'Daman', 'Daman & Diu', 'Daman and Diu', 'Delhi', 'Diu', 'Jammu & Kashmir', 'Jammu and Kashmir', 'Ladakh', 'New Delhi', 'Puducherry']
+- unresolved_names: []
 
 | state | events | first_year | last_year | years_with_records | numeric_displaced_values |
 |---|---|---|---|---|---|
@@ -28,16 +29,16 @@ Generated from local files. Missing records are not treated as zero.
 | Karnataka | 493 | 1969 | 2023 | 50 | 2 |
 | Kerala | 608 | 1968 | 2023 | 54 | 11 |
 | Madhya Pradesh | 259 | 1967 | 2023 | 47 | 1 |
-| Maharashtra | 1015 | 1967 | 2023 | 55 | 9 |
+| Maharashtra | 1016 | 1967 | 2023 | 55 | 9 |
 | Manipur | 22 | 1976 | 2022 | 18 | 3 |
 | Meghalaya | 57 | 1983 | 2023 | 22 | 2 |
 | Mizoram | 27 | 1991 | 2023 | 19 | 1 |
 | Nagaland | 18 | 1981 | 2022 | 12 | 0 |
 | Odisha | 150 | 1967 | 2023 | 48 | 1 |
 | Punjab | 175 | 1969 | 2023 | 44 | 0 |
-| Rajasthan | 264 | 1967 | 2023 | 50 | 2 |
+| Rajasthan | 265 | 1967 | 2023 | 51 | 2 |
 | Sikkim | 64 | 1968 | 2023 | 25 | 1 |
-| Tamil Nadu | 188 | 1969 | 2022 | 47 | 0 |
+| Tamil Nadu | 189 | 1969 | 2022 | 47 | 0 |
 | Telangana | 150 | 1969 | 2023 | 14 | 4 |
 | Tripura | 48 | 1976 | 2019 | 24 | 0 |
 | Uttar Pradesh | 476 | 1967 | 2023 | 55 | 2 |

@@ -5,3 +5,24 @@ data/**
 !data/manual/README.md
 !data/*/
 !data/**/.gitkeep
+models/
+frontend/node_modules/
+frontend/dist/
+
+# Python
+.venv-*/
+*.py[cod]
+.pytest_cache/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
